@@ -1,3 +1,3 @@
 # game-beyond.github.io
 
-Forwards to the [GameBeyond](https://game-beyond.github.io/gamebeyond/) website, which lives in [game-beyond/gamebeyond](https://github.com/game-beyond/gamebeyond) under `site/`.
+Publishes the [GameBeyond](https://game-beyond.github.io/) website. Its source is the `site/` folder of [game-beyond/gamebeyond](https://github.com/game-beyond/gamebeyond); nothing is edited here.
